@@ -1,6 +1,6 @@
 {
-  "count": 110,
-  "fetched_at": "2026-11-30T11:41:27+00:00",
+  "count": 109,
+  "fetched_at": "2026-12-01T19:23:45+00:00",
   "models": [
     {
       "family": "Claude",
@@ -439,12 +439,6 @@
       "free": false,
       "id": "grok-voice-transcribe-2.0",
       "openai_compatible": false
-    },
-    {
-      "family": "Kimi",
-      "free": false,
-      "id": "kimi-k2.7-code",
-      "openai_compatible": true
     },
     {
       "family": "Kimi",
