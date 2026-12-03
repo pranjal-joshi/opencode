@@ -1,6 +1,6 @@
 {
-  "count": 109,
-  "fetched_at": "2026-12-01T19:23:45+00:00",
+  "count": 108,
+  "fetched_at": "2026-12-03T00:33:51+00:00",
   "models": [
     {
       "family": "Claude",
@@ -468,12 +468,6 @@
       "family": "MiniMax",
       "free": false,
       "id": "minimax-m3",
-      "openai_compatible": true
-    },
-    {
-      "family": "Other",
-      "free": true,
-      "id": "beam-free",
       "openai_compatible": true
     },
     {
