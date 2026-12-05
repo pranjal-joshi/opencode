@@ -1,6 +1,6 @@
 {
-  "count": 108,
-  "fetched_at": "2026-12-04T03:14:21+00:00",
+  "count": 110,
+  "fetched_at": "2026-12-05T10:47:12+00:00",
   "models": [
     {
       "family": "Claude",
@@ -598,6 +598,12 @@
     },
     {
       "family": "Other",
+      "free": true,
+      "id": "subq-savant-1.4-free",
+      "openai_compatible": true
+    },
+    {
+      "family": "Other",
       "free": false,
       "id": "text-embedding-3-large",
       "openai_compatible": true
@@ -606,6 +612,12 @@
       "family": "Other",
       "free": false,
       "id": "text-embedding-3-small",
+      "openai_compatible": true
+    },
+    {
+      "family": "Other",
+      "free": true,
+      "id": "tinsel-alpha-free",
       "openai_compatible": true
     },
     {
