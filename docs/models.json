@@ -1,6 +1,6 @@
 {
-  "count": 110,
-  "fetched_at": "2026-12-06T10:27:20+00:00",
+  "count": 111,
+  "fetched_at": "2026-12-07T11:38:28+00:00",
   "models": [
     {
       "family": "Claude",
@@ -108,6 +108,12 @@
       "family": "DeepSeek",
       "free": true,
       "id": "deepseek-v4.1-flash-free",
+      "openai_compatible": true
+    },
+    {
+      "family": "DeepSeek",
+      "free": false,
+      "id": "deepseek-v4.1-flash-ultra-fast",
       "openai_compatible": true
     },
     {
