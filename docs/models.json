@@ -1,6 +1,6 @@
 {
   "count": 111,
-  "fetched_at": "2026-12-07T11:38:28+00:00",
+  "fetched_at": "2026-12-08T13:18:12+00:00",
   "models": [
     {
       "family": "Claude",
@@ -66,12 +66,6 @@
       "family": "Claude",
       "free": false,
       "id": "claude-opus-5-5",
-      "openai_compatible": false
-    },
-    {
-      "family": "Claude",
-      "free": false,
-      "id": "claude-sonnet-4-5",
       "openai_compatible": false
     },
     {
@@ -474,6 +468,12 @@
       "family": "MiniMax",
       "free": false,
       "id": "minimax-m3",
+      "openai_compatible": true
+    },
+    {
+      "family": "Other",
+      "free": false,
+      "id": "amazon-ergo-1.0",
       "openai_compatible": true
     },
     {
