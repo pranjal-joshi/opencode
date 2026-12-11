@@ -1,6 +1,6 @@
 {
   "count": 117,
-  "fetched_at": "2026-12-10T16:54:49+00:00",
+  "fetched_at": "2026-12-11T18:15:14+00:00",
   "models": [
     {
       "family": "Claude",
@@ -132,12 +132,6 @@
       "family": "GPT",
       "free": false,
       "id": "gpt-5-codex",
-      "openai_compatible": false
-    },
-    {
-      "family": "GPT",
-      "free": false,
-      "id": "gpt-5-nano",
       "openai_compatible": false
     },
     {
@@ -624,6 +618,12 @@
       "family": "Other",
       "free": false,
       "id": "seedance-2.5-flash",
+      "openai_compatible": true
+    },
+    {
+      "family": "Other",
+      "free": false,
+      "id": "seedream-5.5",
       "openai_compatible": true
     },
     {
