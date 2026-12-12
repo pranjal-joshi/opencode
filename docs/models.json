@@ -1,6 +1,6 @@
 {
-  "count": 117,
-  "fetched_at": "2026-12-11T18:15:14+00:00",
+  "count": 118,
+  "fetched_at": "2026-12-12T16:56:43+00:00",
   "models": [
     {
       "family": "Claude",
@@ -281,6 +281,12 @@
     {
       "family": "GPT",
       "free": false,
+      "id": "gpt-6.3-astra",
+      "openai_compatible": false
+    },
+    {
+      "family": "GPT",
+      "free": false,
       "id": "gpt-image-2.5-sunburst",
       "openai_compatible": false
     },
@@ -438,6 +444,12 @@
       "family": "Grok",
       "free": false,
       "id": "grok-voice-transcribe-2.0",
+      "openai_compatible": false
+    },
+    {
+      "family": "Grok",
+      "free": false,
+      "id": "grok-voice-tts-1.0",
       "openai_compatible": false
     },
     {
@@ -600,12 +612,6 @@
       "family": "Other",
       "free": true,
       "id": "nemotron-3.5-super-vl-free",
-      "openai_compatible": true
-    },
-    {
-      "family": "Other",
-      "free": true,
-      "id": "seaglass-alpha-free",
       "openai_compatible": true
     },
     {
