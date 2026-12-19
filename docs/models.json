@@ -1,6 +1,6 @@
 {
-  "count": 132,
-  "fetched_at": "2026-12-18T08:21:05+00:00",
+  "count": 137,
+  "fetched_at": "2026-12-19T07:57:52+00:00",
   "models": [
     {
       "family": "Claude",
@@ -120,6 +120,12 @@
       "family": "GLM",
       "free": false,
       "id": "glm-5.3",
+      "openai_compatible": true
+    },
+    {
+      "family": "GLM",
+      "free": false,
+      "id": "glm-5.3-fast",
       "openai_compatible": true
     },
     {
@@ -407,6 +413,12 @@
     {
       "family": "Gemini",
       "free": false,
+      "id": "gemini-helium",
+      "openai_compatible": false
+    },
+    {
+      "family": "Gemini",
+      "free": false,
       "id": "gemini-nano-banana-2.1",
       "openai_compatible": false
     },
@@ -492,6 +504,12 @@
       "family": "Kimi",
       "free": false,
       "id": "kimi-k3.1-pro",
+      "openai_compatible": true
+    },
+    {
+      "family": "Kimi",
+      "free": false,
+      "id": "kimi-k3.1-pro-fast",
       "openai_compatible": true
     },
     {
@@ -587,6 +605,12 @@
     {
       "family": "Other",
       "free": false,
+      "id": "jev-1.16",
+      "openai_compatible": true
+    },
+    {
+      "family": "Other",
+      "free": false,
       "id": "kokoro-82m",
       "openai_compatible": true
     },
@@ -612,6 +636,12 @@
       "family": "Other",
       "free": false,
       "id": "muse-ember-1.0",
+      "openai_compatible": true
+    },
+    {
+      "family": "Other",
+      "free": false,
+      "id": "muse-ember-1.1",
       "openai_compatible": true
     },
     {
