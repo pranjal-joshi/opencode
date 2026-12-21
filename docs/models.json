@@ -1,6 +1,6 @@
 {
-  "count": 137,
-  "fetched_at": "2026-12-20T08:14:48+00:00",
+  "count": 144,
+  "fetched_at": "2026-12-21T08:59:33+00:00",
   "models": [
     {
       "family": "Claude",
@@ -515,6 +515,30 @@
     {
       "family": "MiniMax",
       "free": false,
+      "id": "minimax-h3-highspeed",
+      "openai_compatible": true
+    },
+    {
+      "family": "MiniMax",
+      "free": false,
+      "id": "minimax-h3-image",
+      "openai_compatible": true
+    },
+    {
+      "family": "MiniMax",
+      "free": false,
+      "id": "minimax-h3-lite",
+      "openai_compatible": true
+    },
+    {
+      "family": "MiniMax",
+      "free": false,
+      "id": "minimax-h3-video",
+      "openai_compatible": true
+    },
+    {
+      "family": "MiniMax",
+      "free": false,
       "id": "minimax-m2.5",
       "openai_compatible": true
     },
@@ -528,6 +552,12 @@
       "family": "MiniMax",
       "free": false,
       "id": "minimax-m3",
+      "openai_compatible": true
+    },
+    {
+      "family": "MiniMax",
+      "free": false,
+      "id": "minimax-m3.1-flash",
       "openai_compatible": true
     },
     {
@@ -570,6 +600,12 @@
       "family": "Other",
       "free": true,
       "id": "flint-v1.1-free",
+      "openai_compatible": true
+    },
+    {
+      "family": "Other",
+      "free": false,
+      "id": "hy4",
       "openai_compatible": true
     },
     {
@@ -684,6 +720,12 @@
       "family": "Other",
       "free": true,
       "id": "nemotron-3.5-lightning-free",
+      "openai_compatible": true
+    },
+    {
+      "family": "Other",
+      "free": false,
+      "id": "nemotron-3.5-super-vl",
       "openai_compatible": true
     },
     {
