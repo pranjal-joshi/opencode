@@ -1,6 +1,6 @@
 {
-  "count": 144,
-  "fetched_at": "2026-12-21T08:59:33+00:00",
+  "count": 146,
+  "fetched_at": "2026-12-22T08:58:46+00:00",
   "models": [
     {
       "family": "Claude",
@@ -71,6 +71,12 @@
     {
       "family": "Claude",
       "free": false,
+      "id": "claude-opus-5-6",
+      "openai_compatible": false
+    },
+    {
+      "family": "Claude",
+      "free": false,
       "id": "claude-sonnet-4-6",
       "openai_compatible": false
     },
@@ -84,6 +90,12 @@
       "family": "Claude",
       "free": false,
       "id": "claude-sonnet-5-5",
+      "openai_compatible": false
+    },
+    {
+      "family": "Claude",
+      "free": false,
+      "id": "claude-sonnet-5-6",
       "openai_compatible": false
     },
     {
