@@ -1,6 +1,6 @@
 {
-  "count": 146,
-  "fetched_at": "2026-12-23T08:50:11+00:00",
+  "count": 145,
+  "fetched_at": "2026-12-24T08:54:54+00:00",
   "models": [
     {
       "family": "Claude",
@@ -768,12 +768,6 @@
       "family": "Other",
       "free": false,
       "id": "sonic-3",
-      "openai_compatible": true
-    },
-    {
-      "family": "Other",
-      "free": true,
-      "id": "subq-savant-1.4-free",
       "openai_compatible": true
     },
     {
