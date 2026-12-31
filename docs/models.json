@@ -1,6 +1,6 @@
 {
-  "count": 145,
-  "fetched_at": "2026-12-30T09:23:32+00:00",
+  "count": 144,
+  "fetched_at": "2026-12-31T09:29:35+00:00",
   "models": [
     {
       "family": "Claude",
@@ -132,12 +132,6 @@
       "family": "GLM",
       "free": false,
       "id": "glm-5.3",
-      "openai_compatible": true
-    },
-    {
-      "family": "GLM",
-      "free": false,
-      "id": "glm-5.3-fast",
       "openai_compatible": true
     },
     {
@@ -519,12 +513,6 @@
       "openai_compatible": true
     },
     {
-      "family": "Kimi",
-      "free": false,
-      "id": "kimi-k3.1-pro-fast",
-      "openai_compatible": true
-    },
-    {
       "family": "MiniMax",
       "free": false,
       "id": "minimax-h3-highspeed",
@@ -606,6 +594,12 @@
       "family": "Other",
       "free": false,
       "id": "cohere-embed-v5-pro",
+      "openai_compatible": true
+    },
+    {
+      "family": "Other",
+      "free": true,
+      "id": "crux-alpha-free",
       "openai_compatible": true
     },
     {
